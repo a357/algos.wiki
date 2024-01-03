@@ -1,11 +1,6 @@
-[home](https://github.com/a357/algos/wiki)
-
-asdf
-asdf
-asdf
-asdf
-asdf
-asdf
-asdf
-asdf
-asdf
+[home](https://github.com/a357/algos/wiki)\
+[next](https://github.com/a357/algos/wiki)
+[next](https://github.com/a357/algos/wiki)
+[next](https://github.com/a357/algos/wiki)
+[next](https://github.com/a357/algos/wiki)
+[next](https://github.com/a357/algos/wiki)
