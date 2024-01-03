@@ -1,1 +1,1 @@
-[Home](https://github.com/a357/algos/wiki)
+[home]()
